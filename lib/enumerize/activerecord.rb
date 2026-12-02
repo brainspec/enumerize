@@ -112,7 +112,6 @@ module Enumerize
       end
 
       def cast(value)
-        return value if @subtype.is_a?(Type)
         return value if value.is_a?(::Enumerize::Value)
 
         # First try to find the enumerize value directly
